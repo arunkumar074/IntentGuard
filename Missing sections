@@ -1,0 +1,43 @@
+# IntentGuard – Intelligent Security and Permission Management System
+
+## Project Overview
+IntentGuard is a Java-based security application designed to evaluate user actions and manage access permissions. It calculates risk scores, checks user permissions, and requires approval for sensitive activities to improve application security.
+
+## Key Features
+- **Risk Assessment:** Calculates risk scores based on user activities.
+- **Permission Management:** Checks whether users have permission to perform specific actions.
+- **Approval Management:** Requires user approval for sensitive activities.
+- **Security Logging:** Records user activities and security events.
+- **Database Integration:** Stores and retrieves security logs using MySQL.
+
+## Technologies Used
+- Java
+- Core Java
+- Object-Oriented Programming (OOP)
+- MySQL
+- MySQL Workbench
+- Eclipse IDE
+
+## Project Modules
+1. **IntentGuard:** Main class that controls the application flow.
+2. **RiskEngine:** Calculates risk scores based on different conditions.
+3. **PermissionManager:** Checks permissions and approval requirements.
+4. **SecurityLogger:** Records security activities in the database.
+
+## How It Works
+1. The application receives a user action.
+2. It checks whether the action involves sensitive data.
+3. The RiskEngine calculates the risk score.
+4. The PermissionManager verifies permissions and approval requirements.
+5. The SecurityLogger stores the activity in the MySQL database.
+
+## Learning Outcomes
+- Improved understanding of Core Java and OOP concepts.
+- Practical experience with MySQL database integration.
+- Learned basic risk assessment and permission management.
+- Improved problem-solving and Java programming skills.
+
+## Author
+**Arun Kumar**
+
+GitHub: https://github.com/arunkumar074
